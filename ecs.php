@@ -15,4 +15,3 @@ return ECSConfig::configure()
         ],
         \PhpCsFixer\Fixer\FunctionNotation\StaticLambdaFixer::class => [__DIR__ . '/src/OssServiceProvider.php'],
     ]);
-
