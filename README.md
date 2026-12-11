@@ -2,22 +2,23 @@
 
 OSS storage filesystem for Laravel based on [zing/flysystem-oss](https://github.com/zingimmick/flysystem-oss)
 
-[![Build Status](https://github.com/zingimmick/laravel-flysystem-oss/actions/workflows/tests.yml/badge.svg?banch=2.x)](https://github.com/zingimmick/laravel-flysystem-oss/actions)
-[![Code Coverage](https://codecov.io/gh/zingimmick/laravel-flysystem-oss/branch/2.x/graph/badge.svg)](https://codecov.io/gh/zingimmick/laravel-flysystem-oss)
+[![Build Status](https://github.com/zingimmick/laravel-flysystem-oss/actions/workflows/tests.yml/badge.svg?banch=3.x)](https://github.com/zingimmick/laravel-flysystem-oss/actions)
+[![Code Coverage](https://codecov.io/gh/zingimmick/laravel-flysystem-oss/branch/3.x/graph/badge.svg)](https://codecov.io/gh/zingimmick/laravel-flysystem-oss)
 [![Latest Stable Version](https://poser.pugx.org/zing/laravel-flysystem-oss/v/stable.svg)](https://packagist.org/packages/zing/laravel-flysystem-oss)
 [![Total Downloads](https://poser.pugx.org/zing/laravel-flysystem-oss/downloads)](https://packagist.org/packages/zing/laravel-flysystem-oss)
 [![Latest Unstable Version](https://poser.pugx.org/zing/laravel-flysystem-oss/v/unstable.svg)](https://packagist.org/packages/zing/laravel-flysystem-oss)
 [![License](https://poser.pugx.org/zing/laravel-flysystem-oss/license)](https://packagist.org/packages/zing/laravel-flysystem-oss)
 
 > **Requires**
-> - **[PHP 8.0+](https://php.net/releases/)**
-> - **[Laravel 9.0+](https://laravel.com/docs/releases)**
+> - **[PHP 8.2+](https://php.net/releases/)**
+> - **[Laravel 12.0+](https://laravel.com/docs/releases)**
 
 ## Version Information
 
 | Version | Illuminate | PHP Version | Status                  |
 |:--------|:-----------|:------------|:------------------------|
-| 2.x     | 9.x        | >= 8.0      | Active support :rocket: |
+| 3.x     | 12.x       | >= 8.2      | Active support :rocket: |
+| 2.x     | 9.x        | >= 8.0      | Active support          |
 | 1.x     | 6.x - 8.x  | >= 7.2      | Active support          |
 
 Require Laravel Flysystem OSS using [Composer](https://getcomposer.org):
